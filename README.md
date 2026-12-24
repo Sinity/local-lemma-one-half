@@ -1,5 +1,7 @@
 # Avoiding conflicts up to load one half
 
+**This repository has moved to [independent-transversals](https://github.com/Sinity/independent-transversals), folder [`lean-local-lemma`](https://github.com/Sinity/independent-transversals/tree/master/lean-local-lemma), with its history; the paper is [there](https://github.com/Sinity/independent-transversals/blob/master/paper/local-lemma.pdf) too.** New versions of the paper and of the Lean proofs appear only there. This repository stays readable but is no longer maintained.
+
 [Paper (PDF)](paper/local-lemma.pdf) · [Statements: `Check.lean`](Check.lean) · [Proof](LocalLemma/) · [Hexagon 2612.06371](https://hexagonmath.org/2612.06371) · [Diderot](https://projectdiderot.com/papers/a7baa1c1-c08c-4367-8c61-9e352ec11efe)
 
 Independent random variables X₁, …, Xₙ take values in any spaces, and some pairs of values of different variables are in conflict. Suppose that for almost every value of each variable the probabilities of a conflict with the other variables add up to at most 1/2. Then with probability at least 20⁻ⁿ there is no conflict at all, whatever the distributions are. With 40⁻ⁿ this is verified in Lean completely. The bound 20⁻ⁿ follows from two theorems that are in Lean, `share_iff_prob` here and `uniform_count_ten` in Independent transversals; the step that joins them is written.
